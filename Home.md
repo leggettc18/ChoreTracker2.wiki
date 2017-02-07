@@ -11,6 +11,7 @@ Chore Tracker is designed to provide parents and their children with a fun, digi
 * Aaron Harris
 * Joey Napoli
 * Michael Bowlus
+* Michael Barnes
 * Ryan Leggit
 * Adam Backshall
 * Thomas ???
