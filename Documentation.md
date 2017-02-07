@@ -1,4 +1,4 @@
-[Project Summary]
+* [Project Summary](https://drive.google.com/open?id=0B1nFEzLuGY7rQjR2dENJNkFvbDA)
 
 ## Diagrams
 * [Class Diagrams](https://drive.google.com/open?id=0B1nFEzLuGY7rOFM4TjhEYm5JYlE)<br/>
