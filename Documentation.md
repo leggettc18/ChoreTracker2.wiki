@@ -2,4 +2,4 @@
 
 ## Use Cases
 
-## 
+## Diagrams
