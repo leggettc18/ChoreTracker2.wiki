@@ -2,7 +2,7 @@
 
 ## Product Vision
 <p>
-Who likes to do chores?! If you said no one then your absolutely correct. However, chores are in fact a necessary evil when it come to governing your children. To help you make sure your children complete their chores in a fun, interactive manner that isn't so evil we've created the Chore Tracker. Chore Tracker allows you to keep up with the digital age, and your children by providing an easy and family-oriented way to delegate chores to your children. Chore Tracker also allows you to instill a sense of "work before play" in your children. Stop yelling at your kids to take the trash out and get chore tracker today!
+Who likes to do chores?! If you said no one then your absolutely correct. However, chores are in fact a necessary evil. In order to make sure your children complete their chores in a fun, interactive manner that isn't so evil we've created the Chore Tracker. Chore Tracker allows you to keep up with the digital age by your children by providing a modern and family-oriented way to delegate chores, while instilling a sense of "work before play" in your children. Stop barking at your kids to take the trash out and get Chore Tracker today!
 </p>
 ## Product Description
 <p>
