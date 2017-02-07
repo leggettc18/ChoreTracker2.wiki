@@ -15,7 +15,7 @@ Chore Tracker is designed to provide parents and their children with a fun, digi
 * Michael Barnes
 * Ryan Leggit
 * Adam Backshall
-* Conner
+* Conner Michel
 * Thomas ???
 * Magus ???
 
